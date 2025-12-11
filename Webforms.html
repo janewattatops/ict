@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Webpage with Forms</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+ 
+        header {
+            background: #6c4cb4;
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            height: 40px;
+            margin-right: 15px;
+        }
+        header nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+
+        .container {
+            display: flex;
+            height: calc(100vh - 140px);
+        }
+
+
+        .sidebar {
+            width: 22%;
+            background: #e8dbff;
+            padding: 20px;
+        }
+        .sidebar a {
+            display: block;
+            margin-bottom: 12px;
+            font-size: 18px;
+            color: #4b2c71;
+            text-decoration: none;
+        }
+
+
+        .content {
+            width: 78%;
+            padding: 0;
+            background: #faf7ff;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background: white;
+        }
+
+
+        footer {
+            background: #6c4cb4;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            height: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <div style="display:flex; align-items:center;">
+            <img src="https://i.pinimg.com/736x/04/5a/11/045a11b4640065edc3f7fbfd28e66ff2.jpg" alt="Logo">
+            <h2>My WebForm Page</h2>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h3>Forms Menu</h3>
+            <a href="Registrationfroms.html" target="formFrame">Registration Form</a>
+            <a href="Surveyforms.html" target="formFrame">Survey Form</a>
+            <a href="Biodata.html" target="formFrame">Biodata</a>
+        </div>
+
+
+        <div class="content">
+            <iframe name="formFrame" src="WELCOME.html"></iframe>
+        </div>
+    </div>
+
+
+    <footer>
+        © 2025 Vargas Kyla Jane | Contact: vargaskyla23@gmail.com
+    </footer>
+
+</body>
+</html>

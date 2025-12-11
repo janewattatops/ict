@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Welcome</title>
+
+  
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #5c2b7c, #8d4cc9);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .box {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 20px;
+            width: 70%;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+            border: 2px solid rgba(255, 215, 0, 0.5);
+            z-index: 2;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #ffd700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+        }
+
+        p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        .floating-gif {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+            animation: float 4s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        .floating-gif img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Welcome</h1>
+        <p>This is the Forms Menu</p>
+    </div>
+
+
+    <div class="floating-gif">
+        <img src="https://i.pinimg.com/originals/52/5a/93/525a93894b22fb6b526681e4b9c95449.gif" alt="floating gif">
+    </div>
+
+</body>
+</html>
